@@ -1,21 +1,31 @@
 # qrmaker
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-Simple QR code generator in the browser.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Demo
-[qrmaker](https://code4fukui.github.io/qrmaker/)
+**Live demo**: https://code4fukui.github.io/qrmaker/
 
 ## Features
-- Generate QR codes from text input, URL hash, or file drop
-- Download generated QR codes as SVG vector images
 
-## Usage
-1. Enter text in the input field to generate a QR code.
-2. The QR code will update as you type.
-3. Click the "Download SVG" button to save the QR code as an SVG file.
-4. You can also set the QR code content by adding a hash to the URL (e.g. `https://code4fukui.github.io/qrmaker/#hello`).
-5. Drag and drop a file onto the page to generate a QR code from the file contents.
+- QR code generation
+
+## Technology Stack
+
+**Browser modules (ES imports):**
+
+- [`qr-code.js`](https://code4fukui.github.io/qr-code/qr-code.js)
+- [`readAsArrayBufferAsync.js`](https://code4sabae.github.io/js/readAsArrayBufferAsync.js)
+- [`downloadFile.js`](https://js.sabae.cc/downloadFile.js)
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/qrmaker/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
